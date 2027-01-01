@@ -12,20 +12,23 @@ a{color:inherit;text-underline-offset:3px}img{display:block;max-width:100%;heigh
 .nav div{display:flex;gap:4px}.nav div a{padding:10px 12px;text-decoration:none;font-weight:500;font-size:16px}.nav div a:hover{text-decoration:underline}
 
 /* 每个 App 自己的颜色 */
-.nonopets{--bg:#b9b9b9;--ink:#000;--btn:#000;--on:#fff}
-.inkzen{--bg:#f4f4ef;--ink:#1b1b1b;--btn:#1b1b1b;--on:#f4f4ef}
-.clockist{--bg:#0c0b0a;--ink:#f6efe6;--btn:#ff9140;--on:#1a0c00}
-.snackspin{--bg:#ffc02b;--ink:#3b1708;--btn:#e23d24;--on:#fff}
+.nonopets{--bg:#b9b9b9;--ink:#000}
+.inkzen{--bg:#f4f4ef;--ink:#1b1b1b}
+.clockist{--bg:#0c0b0a;--ink:#f6efe6}
+.snackspin{--bg:#ffc02b;--ink:#3b1708}
 
 /* 首屏：一句话，下面四块颜色铺到两边 */
 .say{display:grid;grid-template-columns:1.25fr 1fr;gap:24px 56px;align-items:end;width:min(1180px,100% - 48px);margin:auto;padding:44px 0 40px}
 .say h1{font-size:clamp(44px,7.2vw,92px)}.say p{font-size:19px;line-height:1.5;max-width:30em}
 .four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));height:clamp(380px,calc(100vh - 330px),620px)}
-.four a{position:relative;overflow:hidden;background:var(--bg);color:var(--ink);text-decoration:none;padding:20px 12% 0}
-.four span{display:block;font-weight:700;font-size:20px;margin-bottom:18px}
-.four>a>img,.four i{transition:transform .35s ease}.four>a>img{width:100%;border-radius:26px;box-shadow:0 0 0 5px #000}
-.four .clockist{padding-inline:7%}.four i{display:grid;gap:14px}.four i img{border-radius:12px}
-.four a:hover>img,.four a:hover i{transform:translateY(-12px)}
+.four a{position:relative;overflow:hidden;background:var(--bg);color:var(--ink);text-decoration:none;padding:22px 14% 0}
+.four span{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:700;font-size:20px;margin-bottom:24px;white-space:nowrap}.four span img{border-radius:10px}.four .inkzen span img{box-shadow:0 0 0 1px #d4d4ca}.four .snackspin span img{box-shadow:0 0 0 2px #3b1708}
+.four i{display:block;transition:transform .35s ease}.four .clockist{padding-inline:8%}.four .clockist i{display:grid;gap:14px}.four .clockist i img{border-radius:12px}
+.four a:hover i{transform:translateY(-12px)}
+
+/* 手机外框 */
+.ph{display:block;padding:2.6%;background:#050505;border-radius:15.5%/7.3%;box-shadow:inset 0 0 0 1.5px #4a4a4c,0 0 0 1.5px #a6a6a8,0 0 0 2.5px #2b2b2d,0 26px 50px -12px #0006}
+.ph img{width:100%;border-radius:13%/6%}
 
 /* 每个 App 一整屏 */
 .app{background:var(--bg);color:var(--ink);padding:88px 0;overflow:hidden}
@@ -34,14 +37,12 @@ a{color:inherit;text-underline-offset:3px}img{display:block;max-width:100%;heigh
 .ico{border-radius:20px;margin-bottom:24px}.snackspin .ico{box-shadow:0 0 0 4px #3b1708}.inkzen .ico{box-shadow:0 0 0 1px #d9d9d0}
 .app h2{font-size:clamp(40px,5vw,64px);margin-bottom:16px}.lead{font-size:23px;line-height:1.35;font-weight:500;margin-bottom:12px;text-wrap:balance}
 .app .txt p{max-width:30em}
-.get{display:inline-block;margin-top:26px;padding:14px 24px;border-radius:12px;background:var(--btn);color:var(--on);font-weight:700;text-decoration:none}.get:hover{text-decoration:underline}
-.get+.get{margin-left:10px}.on{margin-top:14px!important;font-size:16px}
-.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:center}
-.phones img{border-radius:clamp(14px,2vw,26px);box-shadow:0 0 0 5px #000}.phones img:nth-child(2){transform:translateY(28px)}.phones img:nth-child(odd){transform:translateY(-14px)}
-.nonopets .phones img,.nonopets>img{border-radius:0!important;box-shadow:0 0 0 3px #000,8px 8px 0 3px #000!important}
+.get{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.get a{transition:transform .2s ease}.get a:hover{transform:translateY(-2px)}.get img{height:52px;width:auto}
+.soon{display:flex;align-items:center;gap:12px;height:52px;padding:0 20px;border:2px solid;border-radius:12px;font-weight:700}.soon svg{width:22px;height:22px;fill:currentColor}.soon svg:first-of-type{margin-left:4px}
+.phones{display:flex;justify-content:center;align-items:center;padding:12px 0}.phones .ph{flex:0 0 38%;position:relative}
+.phones .ph:first-child{order:2;z-index:2}.phones .ph:nth-child(2){order:1;transform:translateX(13%) rotate(-7deg) scale(.88)}.phones .ph:nth-child(3){order:3;transform:translateX(-13%) rotate(7deg) scale(.88)}
 .nonopets.app{background-image:conic-gradient(#a9a9a9 25%,#0000 0 50%,#a9a9a9 0 75%,#0000 0);background-size:8px 8px}
-.inkzen .phones img,.inkzen>img{box-shadow:0 0 0 1px #d4d4ca,0 18px 40px #0001!important}
-.clocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.clocks img{border-radius:clamp(12px,1.8vw,22px)}.clocks img:first-child{grid-column:1/-1}
+.clocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.clocks img{border-radius:clamp(12px,1.8vw,22px)}.clocks i:first-child{grid-column:1/-1;filter:drop-shadow(0 20px 70px #ff7a1a55)}
 
 .about,.notes{padding:88px 0}.about .wrap,.notes .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px 64px}
 .about h2,.notes h2{font-size:clamp(32px,4vw,48px)}.about p{font-size:20px;line-height:1.55;max-width:34em}.about p+p{margin-top:18px}
@@ -63,9 +64,9 @@ a{color:inherit;text-underline-offset:3px}img{display:block;max-width:100%;heigh
 @media(max-width:820px){
   .wrap,.say,.doc{width:calc(100% - 40px)}.nav{padding:0 20px}.nav div{margin-right:-12px}
   .say{grid-template-columns:minmax(0,1fr);padding:24px 0 28px}.say p{font-size:18px}
-  .four{grid-template-columns:repeat(2,minmax(0,1fr));height:auto}.four a{height:250px;padding-top:14px}.four span{margin-bottom:14px;font-size:18px}.four>a>img{border-radius:20px}
+  .four{grid-template-columns:repeat(2,minmax(0,1fr));height:auto}.four a{height:270px;padding-top:16px}.four span{margin-bottom:16px;font-size:17px;gap:8px}.four span img{width:30px;height:30px;border-radius:8px}
   .app{padding:60px 0}.app .wrap,.app:nth-child(even) .wrap,.about .wrap,.notes .wrap{grid-template-columns:minmax(0,1fr);gap:44px}.app:nth-child(even) .txt{order:0}
-  .phones{gap:12px}.phones img{box-shadow:0 0 0 3px #000}.nonopets .phones img{box-shadow:0 0 0 2px #000,5px 5px 0 2px #000!important}
+  .phones .ph{flex-basis:44%}.phones .ph:nth-child(2){transform:translateX(24%) rotate(-7deg) scale(.86)}.phones .ph:nth-child(3){transform:translateX(-24%) rotate(7deg) scale(.86)}
   .about,.notes{padding:60px 0}.about .wrap,.notes .wrap{gap:20px}.notes{padding-top:0}
   .tabs{gap:4px}.tabs a{padding:9px 10px;font-size:14px}.tabs .lang{padding-inline:4px}
   .foot .wrap{grid-template-columns:1fr 1fr}.foot .brand{grid-column:1/-1}
