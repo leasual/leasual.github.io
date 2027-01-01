@@ -28,7 +28,7 @@ a{color:inherit;text-underline-offset:3px}img{display:block;max-width:100%;heigh
 
 /* 手机外框 */
 .ph{display:block;padding:2.6%;background:#050505;border-radius:15.5%/7.3%;box-shadow:inset 0 0 0 1.5px #4a4a4c,0 0 0 1.5px #a6a6a8,0 0 0 2.5px #2b2b2d,0 26px 50px -12px #0006}
-.ph img{width:100%;border-radius:13%/6%}
+.ph img{width:100%;border-radius:13.6%/6.3%}
 
 /* 每个 App 一整屏 */
 .app{background:var(--bg);color:var(--ink);padding:88px 0;overflow:hidden}
@@ -40,7 +40,8 @@ a{color:inherit;text-underline-offset:3px}img{display:block;max-width:100%;heigh
 .get{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.get a{transition:transform .2s ease}.get a:hover{transform:translateY(-2px)}.get img{height:52px;width:auto}
 .note{margin-top:14px;font-size:15px;opacity:.8}
 .soon{display:flex;align-items:center;gap:12px;height:52px;padding:0 20px;border:2px solid;border-radius:12px;font-weight:700}.soon svg{width:22px;height:22px;fill:currentColor}.soon svg:first-of-type{margin-left:4px}
-.phones{display:flex;justify-content:center;align-items:center;padding:12px 0}.phones .ph{flex:0 0 38%;position:relative}
+.phones{display:flex;justify-content:center;align-items:center;padding:12px 0}/* 内边距的百分比按外层宽度算，所以这里要乘上手机占的宽度，才和首屏的边框一样细 */
+.phones .ph{flex:0 0 38%;padding:calc(2.6% * .38);position:relative}
 .phones .ph:first-child{order:2;z-index:2}.phones .ph:nth-child(2){order:1;transform:translateX(13%) rotate(-7deg) scale(.88)}.phones .ph:nth-child(3){order:3;transform:translateX(-13%) rotate(7deg) scale(.88)}
 .nonopets.app{background-image:conic-gradient(#a9a9a9 25%,#0000 0 50%,#a9a9a9 0 75%,#0000 0);background-size:8px 8px}
 .clocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.clocks img{border-radius:clamp(12px,1.8vw,22px)}.clocks i:first-child{grid-column:1/-1;filter:drop-shadow(0 20px 70px #ff7a1a55)}
@@ -67,7 +68,7 @@ a{color:inherit;text-underline-offset:3px}img{display:block;max-width:100%;heigh
   .say{grid-template-columns:minmax(0,1fr);padding:24px 0 28px}.say p{font-size:18px}
   .four{grid-template-columns:repeat(2,minmax(0,1fr));height:auto}.four a{height:270px;padding-top:16px}.four span{margin-bottom:16px;font-size:17px;gap:8px}.four span img{width:30px;height:30px;border-radius:8px}
   .app{padding:60px 0}.app .wrap,.app:nth-child(even) .wrap,.about .wrap,.notes .wrap{grid-template-columns:minmax(0,1fr);gap:44px}.app:nth-child(even) .txt{order:0}
-  .phones .ph{flex-basis:44%}.phones .ph:nth-child(2){transform:translateX(24%) rotate(-7deg) scale(.86)}.phones .ph:nth-child(3){transform:translateX(-24%) rotate(7deg) scale(.86)}
+  .phones .ph{flex-basis:44%;padding:calc(2.6% * .44)}.phones .ph:nth-child(2){transform:translateX(24%) rotate(-7deg) scale(.86)}.phones .ph:nth-child(3){transform:translateX(-24%) rotate(7deg) scale(.86)}
   .about,.notes{padding:60px 0}.about .wrap,.notes .wrap{gap:20px}.notes{padding-top:0}
   .tabs{gap:4px}.tabs a{padding:9px 10px;font-size:14px}.tabs .lang{padding-inline:4px}
   .foot .wrap{grid-template-columns:1fr 1fr}.foot .brand{grid-column:1/-1}
