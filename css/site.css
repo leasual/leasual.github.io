@@ -38,6 +38,7 @@ a{color:inherit;text-underline-offset:3px}img{display:block;max-width:100%;heigh
 .app h2{font-size:clamp(40px,5vw,64px);margin-bottom:16px}.lead{font-size:23px;line-height:1.35;font-weight:500;margin-bottom:12px;text-wrap:balance}
 .app .txt p{max-width:30em}
 .get{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.get a{transition:transform .2s ease}.get a:hover{transform:translateY(-2px)}.get img{height:52px;width:auto}
+.note{margin-top:14px;font-size:15px;opacity:.8}
 .soon{display:flex;align-items:center;gap:12px;height:52px;padding:0 20px;border:2px solid;border-radius:12px;font-weight:700}.soon svg{width:22px;height:22px;fill:currentColor}.soon svg:first-of-type{margin-left:4px}
 .phones{display:flex;justify-content:center;align-items:center;padding:12px 0}.phones .ph{flex:0 0 38%;position:relative}
 .phones .ph:first-child{order:2;z-index:2}.phones .ph:nth-child(2){order:1;transform:translateX(13%) rotate(-7deg) scale(.88)}.phones .ph:nth-child(3){order:3;transform:translateX(-13%) rotate(7deg) scale(.88)}
