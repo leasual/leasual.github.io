@@ -1,0 +1,6 @@
+{
+  // Cloudflare 部署 geekdroid.dev 用的配置。这个文件跟着网站一起发布到 leasual.github.io 仓库，Cloudflare 从那里读
+  "name": "geekdroid",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": ".", "not_found_handling": "404-page" }
+}
